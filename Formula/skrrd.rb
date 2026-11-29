@@ -37,12 +37,12 @@
 # identical checksums.
 #
 # Placeholders (all single-quoted so shell interpolation can't clash):
-#   0.8.209                — numeric version, no leading "v" (e.g. 0.8.7)
-#   https://updates.skrr.ai/daemon/releases/0.8.209/skrrd-darwin-arm64       — CloudFront feed URL for skrrd-darwin-arm64
-#   52782d8d97a24680e1da3a44d4c5be6189eb32f72accd9fffa27a7dc68b3ee8b       — sha256 of that asset
-#   https://updates.skrr.ai/daemon/releases/0.8.209/skrrd-darwin-x64, 3c0f7d92d07e673abd037100c5a090f0af33f8850f1cb4b686b50c95ea7e60c9
-#   https://updates.skrr.ai/daemon/releases/0.8.209/skrrd-linux-x64,  941fe886ed4858e4a6ba044df9ae6af195f4baa24bf1efb7c3239070b67ea489
-#   https://updates.skrr.ai/daemon/releases/0.8.209/skrrd-linux-arm64, 20f0900b2766915683ccff7b8108739cbfc7419a2c1c6a8b81044147b7549335
+#   0.8.210                — numeric version, no leading "v" (e.g. 0.8.7)
+#   https://updates.skrr.ai/daemon/releases/0.8.210/skrrd-darwin-arm64       — CloudFront feed URL for skrrd-darwin-arm64
+#   7ba2adb791ba0809945f522440dcfcae3d628663338267af0ef13aa63d7442d0       — sha256 of that asset
+#   https://updates.skrr.ai/daemon/releases/0.8.210/skrrd-darwin-x64, be869eea3806a188dc9d174b78d80edb90e5e5377f1835f04702bff37d067e28
+#   https://updates.skrr.ai/daemon/releases/0.8.210/skrrd-linux-x64,  254b007b8d18abbe5ba4547cc8a7ef8b3883f149b4be6ec53bf2ec83e6f1705a
+#   https://updates.skrr.ai/daemon/releases/0.8.210/skrrd-linux-arm64, ee40d9eca95b5968fbad1a76da831c8d6772db0262bf8f973e76d0e0c3ef3f66
 #
 # Install path for users:
 #   brew tap skrr-ai/tap
@@ -59,27 +59,27 @@ class Skrrd < Formula
   desc "Local AI agent runtime for skrr"
   homepage "https://github.com/skrr-ai/OverSky"
   license "UNLICENSED"
-  version "0.8.209"
+  version "0.8.210"
 
   on_macos do
     on_arm do
-      url "https://updates.skrr.ai/daemon/releases/0.8.209/skrrd-darwin-arm64"
-      sha256 "52782d8d97a24680e1da3a44d4c5be6189eb32f72accd9fffa27a7dc68b3ee8b"
+      url "https://updates.skrr.ai/daemon/releases/0.8.210/skrrd-darwin-arm64"
+      sha256 "7ba2adb791ba0809945f522440dcfcae3d628663338267af0ef13aa63d7442d0"
     end
     on_intel do
-      url "https://updates.skrr.ai/daemon/releases/0.8.209/skrrd-darwin-x64"
-      sha256 "3c0f7d92d07e673abd037100c5a090f0af33f8850f1cb4b686b50c95ea7e60c9"
+      url "https://updates.skrr.ai/daemon/releases/0.8.210/skrrd-darwin-x64"
+      sha256 "be869eea3806a188dc9d174b78d80edb90e5e5377f1835f04702bff37d067e28"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://updates.skrr.ai/daemon/releases/0.8.209/skrrd-linux-arm64"
-      sha256 "20f0900b2766915683ccff7b8108739cbfc7419a2c1c6a8b81044147b7549335"
+      url "https://updates.skrr.ai/daemon/releases/0.8.210/skrrd-linux-arm64"
+      sha256 "ee40d9eca95b5968fbad1a76da831c8d6772db0262bf8f973e76d0e0c3ef3f66"
     end
     on_intel do
-      url "https://updates.skrr.ai/daemon/releases/0.8.209/skrrd-linux-x64"
-      sha256 "941fe886ed4858e4a6ba044df9ae6af195f4baa24bf1efb7c3239070b67ea489"
+      url "https://updates.skrr.ai/daemon/releases/0.8.210/skrrd-linux-x64"
+      sha256 "254b007b8d18abbe5ba4547cc8a7ef8b3883f149b4be6ec53bf2ec83e6f1705a"
     end
   end
 
